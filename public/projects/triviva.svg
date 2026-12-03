@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 660" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad-triviva" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070d" />
+      <stop offset="50%" stop-color="#0a0a14" />
+      <stop offset="100%" stop-color="#050508" />
+    </linearGradient>
+
+    <!-- Violet Glow Line Gradient -->
+    <linearGradient id="violet-glow-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Card Background Gradients -->
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121220" />
+      <stop offset="100%" stop-color="#0a0a12" />
+    </linearGradient>
+
+    <linearGradient id="gemini-card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1436" />
+      <stop offset="100%" stop-color="#0e0a22" />
+    </linearGradient>
+
+    <linearGradient id="services-card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14172b" />
+      <stop offset="100%" stop-color="#0a0d1a" />
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glow-violet" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="subtle-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Dot Pattern -->
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b5cf6" fill-opacity="0.07" />
+    </pattern>
+
+    <!-- Arrow Marker -->
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#a78bfa" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1320" height="660" fill="url(#bg-grad-triviva)" />
+  <rect width="1320" height="660" fill="url(#dot-grid)" />
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="480" cy="350" r="240" fill="#8b5cf6" fill-opacity="0.06" filter="url(#glow-violet)" />
+  <circle cx="920" cy="350" r="240" fill="#6366f1" fill-opacity="0.07" filter="url(#glow-violet)" />
+
+  <!-- Schematic Top Telemetry Bar -->
+  <g transform="translate(50, 42)">
+    <circle cx="6" cy="6" r="4" fill="#a78bfa" filter="url(#subtle-glow)" />
+    <text x="20" y="10" font-family="'Space Grotesk', monospace, sans-serif" font-size="12" font-weight="700" fill="#a78bfa" letter-spacing="2">TRIVIVA // ARCHITECTURE SCHEMATIC &amp; SERVICES PIPELINE</text>
+    <text x="1220" y="10" text-anchor="end" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1">GOOGLE GEMINI • FASTAPI • GRADIO • PYDANTIC</text>
+    <line x1="0" y1="26" x2="1220" y2="26" stroke="#272738" stroke-width="1" />
+    <line x1="0" y1="26" x2="320" y2="26" stroke="#8b5cf6" stroke-width="2" />
+  </g>
+
+  <!-- Flow Connectors -->
+  <!-- 1 -> 2 -->
+  <g>
+    <path d="M 235 340 L 265 340" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrowhead)" />
+  </g>
+
+  <!-- 2 -> 3 -->
+  <g>
+    <path d="M 445 340 L 475 340" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrowhead)" />
+  </g>
+
+  <!-- 3 -> 4 -->
+  <g>
+    <path d="M 685 340 L 715 340" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowhead)" />
+  </g>
+
+  <!-- 4 -> 5 -->
+  <g>
+    <path d="M 945 340 L 975 340" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowhead)" />
+  </g>
+
+  <!-- 5 -> 6 -->
+  <g>
+    <path d="M 1155 340 L 1185 340" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrowhead)" />
+  </g>
+
+  <!-- ==================== STAGE 1: USER INPUTS ==================== -->
+  <g transform="translate(50, 115)">
+    <rect x="0" y="0" width="60" height="20" rx="4" fill="#1e1838" stroke="#8b5cf6" stroke-width="0.8" />
+    <text x="30" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#c4b5fd" letter-spacing="1">USER</text>
+
+    <rect x="0" y="28" width="185" height="415" rx="14" fill="url(#card-grad)" stroke="#27273d" stroke-width="1.2" />
+    <rect x="0" y="28" width="185" height="52" rx="14" fill="#141424" />
+    <rect x="0" y="66" width="185" height="14" fill="#141424" />
+    <line x1="0" y1="80" x2="185" y2="80" stroke="#27273d" stroke-width="1" />
+
+    <text x="16" y="54" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700" fill="#ffffff">TRAVELER</text>
+    <text x="16" y="70" font-family="monospace" font-size="10" fill="#a78bfa">Trip Preferences</text>
+
+    <!-- Parameter list -->
+    <g transform="translate(16, 96)">
+      <circle cx="4" cy="8" r="3" fill="#8b5cf6" />
+      <text x="14" y="12" font-family="sans-serif" font-size="11" fill="#f4f4f7">Destination</text>
+
+      <circle cx="4" cy="32" r="3" fill="#8b5cf6" />
+      <text x="14" y="36" font-family="sans-serif" font-size="11" fill="#f4f4f7">Duration (Days)</text>
+
+      <circle cx="4" cy="56" r="3" fill="#8b5cf6" />
+      <text x="14" y="60" font-family="sans-serif" font-size="11" fill="#f4f4f7">Travelers Count</text>
+
+      <circle cx="4" cy="80" r="3" fill="#8b5cf6" />
+      <text x="14" y="84" font-family="sans-serif" font-size="11" fill="#f4f4f7">Budget Ceiling</text>
+
+      <circle cx="4" cy="104" r="3" fill="#8b5cf6" />
+      <text x="14" y="108" font-family="sans-serif" font-size="11" fill="#f4f4f7">Travel Style</text>
+
+      <circle cx="4" cy="128" r="3" fill="#8b5cf6" />
+      <text x="14" y="132" font-family="sans-serif" font-size="11" fill="#f4f4f7">Transport Mode</text>
+
+      <circle cx="4" cy="152" r="3" fill="#8b5cf6" />
+      <text x="14" y="156" font-family="sans-serif" font-size="11" fill="#f4f4f7">Interests &amp; Pacing</text>
+    </g>
+
+    <g transform="translate(14, 305)">
+      <rect width="157" height="120" rx="8" fill="#080810" stroke="#1f1f30" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#71717a" letter-spacing="1">CLIENT INTENT</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10.5" fill="#94a3b8">Unconstrained</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10.5" fill="#94a3b8">multi-variable inputs</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10.5" fill="#94a3b8">submitted to UI</text>
+      <text x="10" y="102" font-family="monospace" font-size="9" fill="#a78bfa">STAGE: 01 // INPUT</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 2: TRIVIVA UI ==================== -->
+  <g transform="translate(265, 115)">
+    <rect x="0" y="0" width="80" height="20" rx="4" fill="#1e1838" stroke="#8b5cf6" stroke-width="0.8" />
+    <text x="40" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#c4b5fd" letter-spacing="1">INTERFACE</text>
+
+    <rect x="0" y="28" width="180" height="415" rx="14" fill="url(#card-grad)" stroke="#27273d" stroke-width="1.2" />
+    <rect x="0" y="28" width="180" height="52" rx="14" fill="#141424" />
+    <rect x="0" y="66" width="180" height="14" fill="#141424" />
+    <line x1="0" y1="80" x2="180" y2="80" stroke="#27273d" stroke-width="1" />
+
+    <text x="16" y="54" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700" fill="#ffffff">TRIVIVA UI</text>
+    <text x="16" y="70" font-family="monospace" font-size="10" fill="#a78bfa">Gradio Web App</text>
+
+    <g transform="translate(14, 96)">
+      <rect width="152" height="34" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+      <text x="10" y="21" font-family="monospace" font-size="9.5" fill="#e2e8f0">Dynamic Forms</text>
+
+      <g transform="translate(0, 42)">
+        <rect width="152" height="34" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+        <text x="10" y="21" font-family="monospace" font-size="9.5" fill="#e2e8f0">Preference Sliders</text>
+      </g>
+
+      <g transform="translate(0, 84)">
+        <rect width="152" height="34" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+        <text x="10" y="21" font-family="monospace" font-size="9.5" fill="#e2e8f0">Real-time Feedback</text>
+      </g>
+
+      <g transform="translate(0, 126)">
+        <rect width="152" height="34" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+        <text x="10" y="21" font-family="monospace" font-size="9.5" fill="#e2e8f0">Itinerary Viewer</text>
+      </g>
+    </g>
+
+    <g transform="translate(14, 305)">
+      <rect width="152" height="120" rx="8" fill="#080810" stroke="#1f1f30" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#71717a" letter-spacing="1">FRONTEND LAYER</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Interactive Gradio</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10" fill="#94a3b8">reactive interface</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10" fill="#94a3b8">with instant state</text>
+      <text x="10" y="102" font-family="monospace" font-size="9" fill="#a78bfa">TECH: GRADIO</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 3: GRADIO / FASTAPI ==================== -->
+  <g transform="translate(475, 115)">
+    <rect x="0" y="0" width="105" height="20" rx="4" fill="#1e1838" stroke="#8b5cf6" stroke-width="0.8" />
+    <text x="52.5" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#c4b5fd" letter-spacing="1">API GATEWAY</text>
+
+    <rect x="0" y="28" width="210" height="415" rx="14" fill="url(#card-grad)" stroke="#27273d" stroke-width="1.2" />
+    <rect x="0" y="28" width="210" height="52" rx="14" fill="#141424" />
+    <rect x="0" y="66" width="210" height="14" fill="#141424" />
+    <line x1="0" y1="80" x2="210" y2="80" stroke="#27273d" stroke-width="1" />
+
+    <text x="16" y="54" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700" fill="#ffffff">FASTAPI BACKEND</text>
+    <text x="16" y="70" font-family="monospace" font-size="10" fill="#a78bfa">Async Service Router</text>
+
+    <g transform="translate(14, 96)">
+      <rect width="182" height="38" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+      <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#ffffff">HTTP REST ENDPOINTS</text>
+      <text x="10" y="30" font-family="sans-serif" font-size="9" fill="#94a3b8">Async request management</text>
+
+      <g transform="translate(0, 48)">
+        <rect width="182" height="38" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+        <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#ffffff">SECURE ROUTING</text>
+        <text x="10" y="30" font-family="sans-serif" font-size="9" fill="#94a3b8">Payload sanitization &amp; auth</text>
+      </g>
+
+      <g transform="translate(0, 96)">
+        <rect width="182" height="38" rx="6" fill="#0b0b16" stroke="#1f1f33" />
+        <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#ffffff">VERCEL SERVERLESS</text>
+        <text x="10" y="30" font-family="sans-serif" font-size="9" fill="#94a3b8">Edge-compatible packaging</text>
+      </g>
+    </g>
+
+    <g transform="translate(14, 290)">
+      <rect width="182" height="135" rx="8" fill="#080810" stroke="#1f1f30" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#71717a" letter-spacing="1">BACKEND ARCHITECTURE</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">High-speed Python</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10" fill="#94a3b8">ASGI server designed</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10" fill="#94a3b8">for microsecond routing</text>
+      <text x="10" y="90" font-family="sans-serif" font-size="10" fill="#94a3b8">and decoupled services</text>
+      <text x="10" y="118" font-family="monospace" font-size="9" fill="#a78bfa">FRAMEWORK: FASTAPI</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 4: PYTHON SERVICES ==================== -->
+  <g transform="translate(715, 115)">
+    <rect x="0" y="0" width="115" height="20" rx="4" fill="#122438" stroke="#38bdf8" stroke-width="0.8" />
+    <text x="57.5" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#7dd3fc" letter-spacing="1">PYTHON SERVICES</text>
+
+    <rect x="0" y="28" width="230" height="415" rx="14" fill="url(#services-card-grad)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="0" y="28" width="230" height="52" rx="14" fill="#0f172a" />
+    <rect x="0" y="66" width="230" height="14" fill="#0f172a" />
+    <line x1="0" y1="80" x2="230" y2="80" stroke="#1e293b" stroke-width="1" />
+
+    <text x="16" y="54" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700" fill="#ffffff">PYTHON SERVICES</text>
+    <text x="16" y="70" font-family="monospace" font-size="10" fill="#38bdf8">Business Logic Engine</text>
+
+    <g transform="translate(14, 96)">
+      <!-- Trip Validation -->
+      <g>
+        <rect width="202" height="44" rx="7" fill="#080e1a" stroke="#1e3a5f" />
+        <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#38bdf8">├── TRIP VALIDATION</text>
+        <text x="10" y="32" font-family="sans-serif" font-size="9.5" fill="#94a3b8">Dates, limits &amp; geographic bounds</text>
+      </g>
+
+      <!-- Budget Engine -->
+      <g transform="translate(0, 52)">
+        <rect width="202" height="44" rx="7" fill="#080e1a" stroke="#1e3a5f" />
+        <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#38bdf8">├── BUDGET ENGINE</text>
+        <text x="10" y="32" font-family="sans-serif" font-size="9.5" fill="#94a3b8">Transport, stay &amp; activity quotas</text>
+      </g>
+
+      <!-- Itinerary Engine -->
+      <g transform="translate(0, 104)">
+        <rect width="202" height="44" rx="7" fill="#080e1a" stroke="#1e3a5f" />
+        <text x="10" y="18" font-family="monospace" font-size="10" font-weight="700" fill="#38bdf8">└── ITINERARY ENGINE</text>
+        <text x="10" y="32" font-family="sans-serif" font-size="9.5" fill="#94a3b8">Pacing &amp; prompt construction</text>
+      </g>
+    </g>
+
+    <g transform="translate(14, 280)">
+      <rect width="202" height="145" rx="8" fill="#050a12" stroke="#112238" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#71717a" letter-spacing="1">SCHEMA INTEGRITY</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Rigorous Pydantic</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10" fill="#94a3b8">models enforce type</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10" fill="#94a3b8">safety on travel constraints</text>
+      <text x="10" y="90" font-family="sans-serif" font-size="10" fill="#94a3b8">and AI output structures</text>
+      <text x="10" y="125" font-family="monospace" font-size="9" fill="#38bdf8">VALIDATOR: PYDANTIC</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 5: GOOGLE GEMINI ==================== -->
+  <g transform="translate(975, 115)">
+    <rect x="0" y="0" width="75" height="20" rx="4" fill="#3b1b63" stroke="#a78bfa" stroke-width="1" />
+    <text x="37.5" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#ffffff" letter-spacing="1">GEN AI</text>
+
+    <rect x="0" y="28" width="180" height="415" rx="14" fill="url(#gemini-card-grad)" stroke="#8b5cf6" stroke-width="1.8" filter="url(#subtle-glow)" />
+    <rect x="0" y="28" width="180" height="52" rx="14" fill="#201a40" />
+    <rect x="0" y="66" width="180" height="14" fill="#201a40" />
+    <line x1="0" y1="80" x2="180" y2="80" stroke="#8b5cf6" stroke-width="1" />
+
+    <text x="16" y="54" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700" fill="#ffffff">GOOGLE GEMINI</text>
+    <text x="16" y="70" font-family="monospace" font-size="10" font-weight="600" fill="#a78bfa">Multimodal Reasoning</text>
+
+    <g transform="translate(14, 96)">
+      <rect width="152" height="48" rx="8" fill="#140f26" stroke="#4c2889" />
+      <text x="10" y="20" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" fill="#ffffff">STRUCTURED JSON</text>
+      <text x="10" y="36" font-family="sans-serif" font-size="9" fill="#c4b5fd">Deterministic schema</text>
+
+      <g transform="translate(0, 56)">
+        <rect width="152" height="48" rx="8" fill="#140f26" stroke="#4c2889" />
+        <text x="10" y="20" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" fill="#ffffff">DAY-BY-DAY SYNTHESIS</text>
+        <text x="10" y="36" font-family="sans-serif" font-size="9" fill="#c4b5fd">Contextual travel plans</text>
+      </g>
+
+      <g transform="translate(0, 112)">
+        <rect width="152" height="48" rx="8" fill="#140f26" stroke="#4c2889" />
+        <text x="10" y="20" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" fill="#ffffff">SECURE SERVER API</text>
+        <text x="10" y="36" font-family="sans-serif" font-size="9" fill="#c4b5fd">Zero exposed API keys</text>
+      </g>
+    </g>
+
+    <g transform="translate(14, 290)">
+      <rect width="152" height="135" rx="8" fill="#0d0a1a" stroke="#372061" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#a78bfa" letter-spacing="1">AI ENGINE</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10" fill="#e2e8f0">Context window</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10" fill="#94a3b8">reasoning over</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10" fill="#94a3b8">budgets, sights</text>
+      <text x="10" y="90" font-family="sans-serif" font-size="10" fill="#94a3b8">&amp; pacing</text>
+      <text x="10" y="118" font-family="monospace" font-size="9" fill="#38bdf8">ENGINE: GEMINI</text>
+    </g>
+  </g>
+
+  <!-- ==================== STAGE 6: STRUCTURED OUTPUT ==================== -->
+  <g transform="translate(1185, 115)">
+    <rect x="0" y="0" width="80" height="20" rx="4" fill="#1e1838" stroke="#8b5cf6" stroke-width="0.8" />
+    <text x="40" y="14" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#c4b5fd" letter-spacing="1">OUTPUT</text>
+
+    <rect x="0" y="28" width="180" height="415" rx="14" fill="url(#card-grad)" stroke="#27273d" stroke-width="1.2" />
+    <rect x="0" y="28" width="180" height="52" rx="14" fill="#141424" />
+    <rect x="0" y="66" width="180" height="14" fill="#141424" />
+    <line x1="0" y1="80" x2="180" y2="80" stroke="#27273d" stroke-width="1" />
+
+    <text x="14" y="54" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#ffffff">ITINERARY</text>
+    <text x="14" y="70" font-family="monospace" font-size="9.5" fill="#a78bfa">Plan + Budget</text>
+
+    <g transform="translate(12, 96)">
+      <g>
+        <rect width="156" height="30" rx="5" fill="#0c0c18" stroke="#1d1d2e" />
+        <text x="8" y="19" font-family="sans-serif" font-size="10" font-weight="600" fill="#f4f4f7">Day-by-Day Schedule</text>
+      </g>
+
+      <g transform="translate(0, 36)">
+        <rect width="156" height="30" rx="5" fill="#0c0c18" stroke="#1d1d2e" />
+        <text x="8" y="19" font-family="sans-serif" font-size="10" font-weight="600" fill="#f4f4f7">Morning/Aft/Evening</text>
+      </g>
+
+      <g transform="translate(0, 72)">
+        <rect width="156" height="30" rx="5" fill="#0c0c18" stroke="#1d1d2e" />
+        <text x="8" y="19" font-family="sans-serif" font-size="10" font-weight="600" fill="#f4f4f7">Cost Breakdown</text>
+      </g>
+
+      <g transform="translate(0, 108)">
+        <rect width="156" height="30" rx="5" fill="#0c0c18" stroke="#1d1d2e" />
+        <text x="8" y="19" font-family="sans-serif" font-size="10" font-weight="600" fill="#f4f4f7">Food &amp; Attractions</text>
+      </g>
+
+      <g transform="translate(0, 144)">
+        <rect width="156" height="30" rx="5" fill="#0c0c18" stroke="#1d1d2e" />
+        <text x="8" y="19" font-family="sans-serif" font-size="10" font-weight="600" fill="#f4f4f7">Local Travel Tips</text>
+      </g>
+    </g>
+
+    <g transform="translate(12, 305)">
+      <rect width="156" height="120" rx="8" fill="#080810" stroke="#1f1f30" />
+      <text x="10" y="20" font-family="monospace" font-size="8.5" fill="#71717a" letter-spacing="1">STRUCTURED RESULT</text>
+      <text x="10" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Comprehensive</text>
+      <text x="10" y="58" font-family="sans-serif" font-size="10" fill="#94a3b8">itinerary with</text>
+      <text x="10" y="74" font-family="sans-serif" font-size="10" fill="#94a3b8">daily cost analytics</text>
+      <text x="10" y="102" font-family="monospace" font-size="9" fill="#a78bfa">STATUS: READY</text>
+    </g>
+  </g>
+
+  <!-- Technical Telemetry Footer -->
+  <g transform="translate(50, 600)">
+    <line x1="0" y1="0" x2="1220" y2="0" stroke="#1e1e2d" stroke-width="1" />
+    <text x="0" y="24" font-family="monospace" font-size="10" fill="#71717a" letter-spacing="0.5">ARCHITECTURE: USER ➔ TRIVIVA UI ➔ GRADIO/FASTAPI ➔ PYTHON SERVICES (TRIP VALIDATION, BUDGET ENGINE, ITINERARY ENGINE) ➔ GOOGLE GEMINI ➔ STRUCTURED ITINERARY</text>
+    <text x="1220" y="24" text-anchor="end" font-family="monospace" font-size="10" fill="#a78bfa" letter-spacing="1">SYSTEM ACCURACY: VERIFIED</text>
+  </g>
+</svg>

@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-agent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080f" />
+      <stop offset="50%" stop-color="#090e18" />
+      <stop offset="100%" stop-color="#05060a" />
+    </linearGradient>
+
+    <linearGradient id="emerald-glow-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="agent-card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1f24" />
+      <stop offset="100%" stop-color="#091116" />
+    </linearGradient>
+
+    <filter id="glow-emerald" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="subtle-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <pattern id="dot-grid-agent" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#10b981" fill-opacity="0.08" />
+    </pattern>
+
+    <marker id="arrow-emerald" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#34d399" />
+    </marker>
+
+    <marker id="arrow-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#38bdf8" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bg-grad-agent)" />
+  <rect width="1280" height="720" fill="url(#dot-grid-agent)" />
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="640" cy="280" r="240" fill="#10b981" fill-opacity="0.07" filter="url(#glow-emerald)" />
+  <circle cx="1020" cy="300" r="190" fill="#38bdf8" fill-opacity="0.06" filter="url(#glow-emerald)" />
+
+  <!-- Top Telemetry Header -->
+  <g transform="translate(56, 46)">
+    <circle cx="6" cy="6" r="4" fill="#34d399" filter="url(#subtle-glow)" />
+    <text x="20" y="10" font-family="monospace" font-size="12" font-weight="700" fill="#34d399" letter-spacing="2">SYSTEM ID: AI-AGENT-AUTOMATION // N8N INTELLIGENT WORKFLOW</text>
+    <text x="1168" y="10" text-anchor="end" font-family="monospace" font-size="11" fill="#71717a" letter-spacing="1">N8N • GROQ LLM • GOOGLE CALENDAR • OAUTH 2.0</text>
+    <line x1="0" y1="26" x2="1168" y2="26" stroke="#1f2937" stroke-width="1" />
+    <line x1="0" y1="26" x2="340" y2="26" stroke="#10b981" stroke-width="2" />
+  </g>
+
+  <!-- Main Flow Connectors -->
+  <!-- Chat Trigger -> AI Agent -->
+  <path d="M 326 245 L 444 245" stroke="url(#emerald-glow-line)" stroke-width="2.2" marker-end="url(#arrow-emerald)" />
+  <text x="385" y="233" text-anchor="middle" font-family="monospace" font-size="10" fill="#6ee7b7">main</text>
+
+  <!-- AI Agent -> Google Calendar Tool -->
+  <path d="M 814 245 L 924 245" stroke="url(#emerald-glow-line)" stroke-width="2.2" marker-end="url(#arrow-cyan)" />
+  <text x="869" y="233" text-anchor="middle" font-family="monospace" font-size="10" fill="#7dd3fc">ai_tool</text>
+
+  <!-- Groq Chat Model -> AI Agent -->
+  <path d="M 435 450 C 435 395, 550 400, 550 364" fill="none" stroke="#10b981" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-emerald)" />
+  <text x="455" y="405" font-family="monospace" font-size="10" fill="#6ee7b7">ai_languageModel</text>
+
+  <!-- Simple Memory -> AI Agent -->
+  <path d="M 755 450 C 755 395, 700 400, 700 364" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-cyan)" />
+  <text x="738" y="405" font-family="monospace" font-size="10" fill="#7dd3fc">ai_memory</text>
+
+  <!-- ==================== NODE 1: CHAT TRIGGER ==================== -->
+  <g transform="translate(56, 130)">
+    <rect width="270" height="230" rx="14" fill="#0d121d" stroke="#1f2d3d" stroke-width="1.5" />
+    <rect x="0" y="0" width="270" height="42" rx="14" fill="#131c2b" />
+    <circle cx="22" cy="21" r="5" fill="#34d399" />
+    <text x="36" y="25" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f4f4f5" letter-spacing="0.5">01 // CHAT TRIGGER</text>
+
+    <text x="20" y="68" font-family="monospace" font-size="11" fill="#6ee7b7">When chat message received</text>
+    <text x="20" y="86" font-family="monospace" font-size="10" fill="#71717a">langchain.chatTrigger v1.4</text>
+
+    <!-- Chat Bubble Mockup -->
+    <rect x="20" y="106" width="230" height="72" rx="8" fill="#080b12" stroke="#1e293b" stroke-width="1" />
+    <text x="32" y="128" font-family="monospace" font-size="10" fill="#94a3b8">USER PROMPT:</text>
+    <text x="32" y="148" font-family="sans-serif" font-size="11" fill="#e2e8f0">"Schedule AI project review</text>
+    <text x="32" y="164" font-family="sans-serif" font-size="11" fill="#e2e8f0">tomorrow at 10:00 AM"</text>
+
+    <rect x="20" y="192" width="110" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="75" y="207" text-anchor="middle" font-family="monospace" font-size="10" fill="#6ee7b7">WEBHOOK ACTIVE</text>
+  </g>
+
+  <!-- ==================== NODE 2: AI AGENT HUB ==================== -->
+  <g transform="translate(454, 115)">
+    <rect width="360" height="245" rx="16" fill="url(#agent-card-grad)" stroke="#10b981" stroke-width="1.8" filter="url(#subtle-glow)" />
+    <rect x="0" y="0" width="360" height="46" rx="16" fill="#0f292a" />
+    <circle cx="24" cy="23" r="6" fill="#34d399" />
+    <text x="40" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ecfdf5" letter-spacing="0.8">02 // AI AGENT ORCHESTRATOR</text>
+
+    <text x="24" y="72" font-family="monospace" font-size="11" fill="#a7f3d0">@n8n/n8n-nodes-langchain.agent (v3.1)</text>
+
+    <!-- Internal Reasoning Blocks -->
+    <g transform="translate(24, 92)">
+      <rect width="312" height="40" rx="8" fill="#091318" stroke="#1e3a42" />
+      <text x="14" y="17" font-family="monospace" font-size="10" fill="#34d399">INTENT PARSING</text>
+      <text x="14" y="32" font-family="sans-serif" font-size="11" fill="#cbd5e1">Extracts scheduling intent, date, time &amp; duration</text>
+    </g>
+
+    <g transform="translate(24, 142)">
+      <rect width="312" height="40" rx="8" fill="#091318" stroke="#1e3a42" />
+      <text x="14" y="17" font-family="monospace" font-size="10" fill="#38bdf8">TOOL BINDING &amp; MEMORY</text>
+      <text x="14" y="32" font-family="sans-serif" font-size="11" fill="#cbd5e1">Routes context via Simple Memory &amp; Groq LLM</text>
+    </g>
+
+    <!-- Bottom Port Indicators -->
+    <g transform="translate(24, 198)">
+      <rect x="0" y="0" width="96" height="26" rx="5" fill="#052e2b" stroke="#10b981" stroke-width="0.9" />
+      <text x="48" y="17" text-anchor="middle" font-family="monospace" font-size="10" fill="#6ee7b7">Chat Model</text>
+
+      <rect x="108" y="0" width="96" height="26" rx="5" fill="#082f49" stroke="#38bdf8" stroke-width="0.9" />
+      <text x="156" y="17" text-anchor="middle" font-family="monospace" font-size="10" fill="#7dd3fc">Memory</text>
+
+      <rect x="216" y="0" width="96" height="26" rx="5" fill="#1e1b4b" stroke="#818cf8" stroke-width="0.9" />
+      <text x="264" y="17" text-anchor="middle" font-family="monospace" font-size="10" fill="#a5b4fc">Tool Call</text>
+    </g>
+  </g>
+
+  <!-- ==================== NODE 3: GOOGLE CALENDAR TOOL ==================== -->
+  <g transform="translate(934, 115)">
+    <rect width="290" height="260" rx="14" fill="#0d121d" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="0" y="0" width="290" height="44" rx="14" fill="#0f2338" />
+    <circle cx="22" cy="22" r="5" fill="#38bdf8" />
+    <text x="36" y="26" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f0f9ff" letter-spacing="0.5">03 // GOOGLE CALENDAR</text>
+
+    <text x="20" y="68" font-family="monospace" font-size="11" fill="#7dd3fc">Create an event in Google Calendar</text>
+    <text x="20" y="85" font-family="monospace" font-size="10" fill="#71717a">OAuth 2.0 • googleCalendarTool v1.3</text>
+
+    <!-- $fromAI Extracted Fields -->
+    <g transform="translate(20, 102)">
+      <rect width="250" height="108" rx="8" fill="#070a10" stroke="#1e293b" />
+      <text x="14" y="22" font-family="monospace" font-size="10" fill="#34d399">$fromAI(&apos;Summary&apos;)</text>
+      <text x="150" y="22" font-family="monospace" font-size="10" fill="#e2e8f0">AI Review</text>
+
+      <text x="14" y="44" font-family="monospace" font-size="10" fill="#34d399">$fromAI(&apos;Start&apos;)</text>
+      <text x="150" y="44" font-family="monospace" font-size="10" fill="#e2e8f0">10:00 AM</text>
+
+      <text x="14" y="66" font-family="monospace" font-size="10" fill="#34d399">$fromAI(&apos;End&apos;)</text>
+      <text x="150" y="66" font-family="monospace" font-size="10" fill="#94a3b8">+1 hr default</text>
+
+      <text x="14" y="88" font-family="monospace" font-size="10" fill="#38bdf8">Use_Default_Reminders</text>
+      <text x="175" y="88" font-family="monospace" font-size="10" fill="#e2e8f0">true</text>
+    </g>
+
+    <rect x="20" y="224" width="128" height="22" rx="4" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="84" y="239" text-anchor="middle" font-family="monospace" font-size="10" fill="#7dd3fc">EVENT CREATED ✓</text>
+  </g>
+
+  <!-- ==================== SUB-NODE A: GROQ CHAT MODEL ==================== -->
+  <g transform="translate(300, 450)">
+    <rect width="270" height="140" rx="12" fill="#0d131d" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.3" />
+    <rect x="0" y="0" width="270" height="36" rx="12" fill="#0c2624" />
+    <text x="18" y="23" font-family="sans-serif" font-size="12" font-weight="bold" fill="#6ee7b7">GROQ CHAT MODEL</text>
+
+    <text x="18" y="60" font-family="monospace" font-size="11" fill="#e2e8f0">model: openai/gpt-oss-120b</text>
+    <text x="18" y="80" font-family="monospace" font-size="10" fill="#94a3b8">@n8n/n8n-nodes-langchain.lmChatGroq</text>
+
+    <rect x="18" y="98" width="142" height="24" rx="5" fill="#064e3b" fill-opacity="0.4" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="89" y="114" text-anchor="middle" font-family="monospace" font-size="10" fill="#6ee7b7">GROQ API CREDENTIALS</text>
+  </g>
+
+  <!-- ==================== SUB-NODE B: SIMPLE MEMORY ==================== -->
+  <g transform="translate(620, 450)">
+    <rect width="270" height="140" rx="12" fill="#0d131d" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.3" />
+    <rect x="0" y="0" width="270" height="36" rx="12" fill="#0e2236" />
+    <text x="18" y="23" font-family="sans-serif" font-size="12" font-weight="bold" fill="#7dd3fc">SIMPLE MEMORY</text>
+
+    <text x="18" y="60" font-family="monospace" font-size="11" fill="#e2e8f0">Buffer Window Context</text>
+    <text x="18" y="80" font-family="monospace" font-size="10" fill="#94a3b8">langchain.memoryBufferWindow v1.4</text>
+
+    <rect x="18" y="98" width="160" height="24" rx="5" fill="#082f49" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="98" y="114" text-anchor="middle" font-family="monospace" font-size="10" fill="#7dd3fc">MULTI-TURN CONTEXT</text>
+  </g>
+
+  <!-- Bottom Telemetry Footer -->
+  <g transform="translate(56, 650)">
+    <line x1="0" y1="0" x2="1168" y2="0" stroke="#1f2937" stroke-width="1" />
+    <text x="0" y="26" font-family="monospace" font-size="11" fill="#6ee7b7">WORKFLOW: AI-agent-workflow.json</text>
+    <text x="640" y="26" text-anchor="middle" font-family="monospace" font-size="11" fill="#94a3b8">CHAT INPUT → GROQ REASONING + MEMORY → GOOGLE CALENDAR EVENT</text>
+    <text x="1168" y="26" text-anchor="end" font-family="monospace" font-size="11" fill="#71717a">5 NODES • EXECUTION ORDER V1</text>
+  </g>
+</svg>
